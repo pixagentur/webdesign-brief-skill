@@ -1,19 +1,19 @@
 {
   "name": "webdesign-brief-skill",
   "owner": {
-    "name": "Christoph Beben",
+    "name": "pixagentur",
     "email": "christoph.beben79@gmail.com",
     "url": "https://pixagentur.de"
   },
   "metadata": {
     "description": "Pixagentur Webdesign-Brief Skill — verpflichtendes Intake-Briefing vor jedem Webdesign-Auftrag",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "webdesign-brief",
       "description": "Verpflichtendes Intake-Briefing für jeden neuen Webdesign-Auftrag: fragt Branche, Kunde, Farben, Hero-Layout, Animationen, Hintergrund, Bildmaterial, Referenzen, Tech-Stack, Umfang, Conversion-Ziel und Sprache ab, bevor Design/Code entsteht.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "./",
       "strict": false,
       "skills": [
