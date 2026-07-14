@@ -1,5 +1,7 @@
 # webdesign-brief-skill
 
+**Version:** 1.1.0 · **Autor:** Christoph Beben ([pixagentur](https://pixagentur.de)) · [Changelog](CHANGELOG.md)
+
 Claude-Skill von [pixagentur](https://pixagentur.de): ein verpflichtendes Intake-Briefing, das vor jedem neuen Webdesign-Auftrag (neue Webseite, Landingpage, Redesign) automatisch greift und Branche, Kunde, Farben, Hero-Layout, Animationen, Hintergrund, Bildmaterial, Referenzen, Tech-Stack, Umfang, Conversion-Ziel und Sprache abfragt — bevor irgendein Design oder Code entsteht.
 
 ## Installation
